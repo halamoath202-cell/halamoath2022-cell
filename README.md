@@ -12,8 +12,7 @@ A passionate AI Engineer focused on building end-to-end intelligent systems, fro
 
 ### 🧰 Tech Stack & Tools
 
-- **Languages:** Python, SQL
+- **Languages:** Python
 - **AI/Deep Learning Frameworks:** PyTorch, Torchvision, Hugging Face (Transformers), Scikit-Learn
 - **Architectures:** VideoMAE, EfficientNet, Bi-LSTM, CNNs
 - **Deployment & Backend:** Flask, REST APIs, Telegram Bot API
-- **Databases:** SQL Server
